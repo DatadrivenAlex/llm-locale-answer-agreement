@@ -1,0 +1,32 @@
+{
+  "baseline_locale": "en",
+  "locales": [
+    "en",
+    "de",
+    "ro"
+  ],
+  "cases": [
+    {
+      "id": "refund",
+      "answers": {
+        "en": "eligible",
+        "de": "eligible",
+        "ro": "ineligible"
+      }
+    },
+    {
+      "id": "setup",
+      "answers": {
+        "en": "abstain",
+        "de": "abstain"
+      }
+    },
+    {
+      "id": "billing",
+      "answers": {
+        "de": "escalate",
+        "ro": "escalate"
+      }
+    }
+  ]
+}
